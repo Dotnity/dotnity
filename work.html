@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Dotnity Portfolio - View our recent projects and case studies">
-    <title>Work - Dotnity</title>
+    <meta name="description" content="Explore Dotnity's own product, Finity, and client website work such as Ram Motors.">
+    <title>Work &amp; Projects - Dotnity</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -34,134 +35,68 @@
     </nav>
 
     <main role="main">
-        <!-- Hero Banner -->
-        <section class="hero" style="min-height: 60vh;">
+        <section class="hero work-portfolio-hero">
             <div class="hero-content">
-                <h1 class="hero-title">Our Work</h1>
-                <p class="hero-subtitle">
-                    Showcasing projects we're proud of—from web apps to complete digital transformations.
-                </p>
+                <span class="finity-work-kicker"><i class="bi bi-grid" aria-hidden="true"></i> Products &amp; client websites</span>
+                <h1 class="hero-title">Work by Dotnity</h1>
+                <p class="hero-subtitle">A selection of products we build ourselves and websites created for our clients.</p>
             </div>
         </section>
 
-        <!-- Portfolio Section -->
-        <section class="section container">
-            <!-- Filter Buttons -->
-            <div class="text-center mb-4xl">
-                <h2 class="section-title">Featured Projects</h2>
-                <div style="display: flex; gap: var(--spacing-md); justify-content: center; flex-wrap: wrap;">
-                    <button class="btn btn-outline filter-btn active" data-filter="all">All Projects</button>
-                    <button class="btn btn-outline filter-btn" data-filter="web">Web Apps</button>
-                    <button class="btn btn-outline filter-btn" data-filter="design">Design</button>
-                    <button class="btn btn-outline filter-btn" data-filter="ecommerce">E-Commerce</button>
-                </div>
+        <section class="section container" aria-labelledby="dotnity-products-title">
+            <div class="work-section-heading">
+                <span class="finity-section-label">Built by Dotnity</span>
+                <h2 id="dotnity-products-title" class="section-title">Our product</h2>
+                <p class="section-subtitle">A Dotnity-owned app designed to make everyday money management clearer.</p>
             </div>
-
-            <!-- Project Grid -->
-            <div class="grid grid-2">
-                <!-- Project 1 -->
-                <div class="card project-item" data-category="web ecommerce">
-                    <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #6a0dad, #9b5de5); border-radius: var(--radius-lg); margin-bottom: var(--spacing-lg); display: flex; align-items: center; justify-content: center;">
-                        <i class="bi bi-bag-check" style="font-size: 4rem; color: white;"></i>
-                    </div>
-                    <h3>E-Commerce Platform Redesign</h3>
-                    <p>Redesigned and rebuilt a complete e-commerce platform with improved user experience, faster load times, and integrated payment processing.</p>
-                    <div style="display: flex; gap: var(--spacing-sm); flex-wrap: wrap; margin: var(--spacing-lg) 0;">
-                        <span class="text-xs" style="background: var(--color-gray-100); padding: var(--spacing-sm) var(--spacing-md); border-radius: var(--radius-full); font-size: var(--font-size-xs);">React</span>
-                        <span class="text-xs" style="background: var(--color-gray-100); padding: var(--spacing-sm) var(--spacing-md); border-radius: var(--radius-full); font-size: var(--font-size-xs);">Node.js</span>
-                        <span class="text-xs" style="background: var(--color-gray-100); padding: var(--spacing-sm) var(--spacing-md); border-radius: var(--radius-full); font-size: var(--font-size-xs);">PostgreSQL</span>
+            <article class="work-project-card">
+                <div class="work-project-visual work-project-visual--finity">
+                    <span class="work-project-badge">Dotnity product · Android</span>
+                    <img src="assets/finity/mockups/AddTransaction-portrait.png" alt="Finity Add Transaction screen" width="1245" height="2359" loading="lazy" decoding="async">
+                    <img src="assets/finity/mockups/FinancialReport-portrait.png" alt="Finity Financial Reports screen" width="1245" height="2359" loading="lazy" decoding="async">
+                </div>
+                <div class="work-project-copy">
+                    <p class="work-project-type">Our own product</p>
+                    <h3>Finity: Money &amp; Budget Manager</h3>
+                    <p>Finity brings spending, budgets, bills, recurring transactions, and debt tracking together in one Android finance app.</p>
+                    <ul class="work-project-tags" aria-label="Finity features">
+                        <li>Personal finance</li>
+                        <li>Budgets &amp; bills</li>
+                        <li>Financial reports</li>
+                    </ul>
+                    <div class="work-project-links">
+                        <a href="finity.html" class="btn btn-primary">Explore Finity</a>
+                        <a href="https://play.google.com/store/apps/details?id=com.dotnity.finity" class="text-primary" target="_blank" rel="noopener noreferrer">Google Play <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
                     </div>
                 </div>
-
-                <!-- Project 2 -->
-                <div class="card project-item" data-category="web design">
-                    <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #06b6d4, #22d3ee); border-radius: var(--radius-lg); margin-bottom: var(--spacing-lg); display: flex; align-items: center; justify-content: center;">
-                        <i class="bi bi-graph-up" style="font-size: 4rem; color: white;"></i>
-                    </div>
-                    <h3>SaaS Analytics Dashboard</h3>
-                    <p>Built a comprehensive analytics dashboard for a SaaS platform with real-time data visualization, custom reports, and API integration.</p>
-                    <div style="display: flex; gap: var(--spacing-sm); flex-wrap: wrap; margin: var(--spacing-lg) 0;">
-                        <span class="text-xs" style="background: var(--color-gray-100); padding: var(--spacing-sm) var(--spacing-md); border-radius: var(--radius-full); font-size: var(--font-size-xs);">Vue.js</span>
-                        <span class="text-xs" style="background: var(--color-gray-100); padding: var(--spacing-sm) var(--spacing-md); border-radius: var(--radius-full); font-size: var(--font-size-xs);">.NET Core</span>
-                        <span class="text-xs" style="background: var(--color-gray-100); padding: var(--spacing-sm) var(--spacing-md); border-radius: var(--radius-full); font-size: var(--font-size-xs);">WebSocket</span>
-                    </div>
-                </div>
-
-                <!-- Project 3 -->
-                <div class="card project-item" data-category="design">
-                    <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #f59e0b, #fbbf24); border-radius: var(--radius-lg); margin-bottom: var(--spacing-lg); display: flex; align-items: center; justify-content: center;">
-                        <i class="bi bi-palette" style="font-size: 4rem; color: white;"></i>
-                    </div>
-                    <h3>Brand Identity & Website</h3>
-                    <p>Complete brand identity design including logo, color palette, typography, and a responsive website that reflects the brand values.</p>
-                    <div style="display: flex; gap: var(--spacing-sm); flex-wrap: wrap; margin: var(--spacing-lg) 0;">
-                        <span class="text-xs" style="background: var(--color-gray-100); padding: var(--spacing-sm) var(--spacing-md); border-radius: var(--radius-full); font-size: var(--font-size-xs);">Figma</span>
-                        <span class="text-xs" style="background: var(--color-gray-100); padding: var(--spacing-sm) var(--spacing-md); border-radius: var(--radius-full); font-size: var(--font-size-xs);">HTML/CSS</span>
-                        <span class="text-xs" style="background: var(--color-gray-100); padding: var(--spacing-sm) var(--spacing-md); border-radius: var(--radius-full); font-size: var(--font-size-xs);">JavaScript</span>
-                    </div>
-                </div>
-
-                <!-- Project 4 -->
-                <div class="card project-item" data-category="web ecommerce">
-                    <div style="width: 100%; height: 250px; background: linear-gradient(135deg, #10b981, #34d399); border-radius: var(--radius-lg); margin-bottom: var(--spacing-lg); display: flex; align-items: center; justify-content: center;">
-                        <i class="bi bi-shop" style="font-size: 4rem; color: white;"></i>
-                    </div>
-                    <h3>Multi-Vendor Marketplace</h3>
-                    <p>Developed a multi-vendor marketplace platform with vendor management, commission tracking, and comprehensive admin dashboard.</p>
-                    <div style="display: flex; gap: var(--spacing-sm); flex-wrap: wrap; margin: var(--spacing-lg) 0;">
-                        <span class="text-xs" style="background: var(--color-gray-100); padding: var(--spacing-sm) var(--spacing-md); border-radius: var(--radius-full); font-size: var(--font-size-xs);">Next.js</span>
-                        <span class="text-xs" style="background: var(--color-gray-100); padding: var(--spacing-sm) var(--spacing-md); border-radius: var(--radius-full); font-size: var(--font-size-xs);">MongoDB</span>
-                        <span class="text-xs" style="background: var(--color-gray-100); padding: var(--spacing-sm) var(--spacing-md); border-radius: var(--radius-full); font-size: var(--font-size-xs);">Stripe</span>
-                    </div>
-                </div>
-            </div>
+            </article>
         </section>
 
-        <!-- Process Section -->
-        <section class="section container" style="background: var(--color-gray-50); border-radius: var(--radius-2xl); padding: var(--spacing-3xl) var(--spacing-2xl);">
-            <div class="text-center mb-4xl">
-                <h2 class="section-title">Our Development Process</h2>
-                <p class="section-subtitle">A proven methodology for successful project delivery</p>
+        <section class="section container" aria-labelledby="client-work-title">
+            <div class="work-section-heading">
+                <span class="finity-section-label">Created for a client</span>
+                <h2 id="client-work-title" class="section-title">Client work</h2>
+                <p class="section-subtitle">Websites built to help real businesses present their services and connect with customers.</p>
             </div>
-
-            <div class="grid grid-4">
-                <div class="text-center">
-                    <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #6a0dad, #9b5de5); border-radius: 50%; margin: 0 auto var(--spacing-lg); display: flex; align-items: center; justify-content: center; font-weight: bold; color: white;">1</div>
-                    <h3>Discovery</h3>
-                    <p>We understand your goals, challenges, and users before writing any code.</p>
+            <article class="work-project-card work-project-card--reverse">
+                <div class="work-project-visual work-project-visual--ram">
+                    <span class="work-project-badge">Client website · Mumbai</span>
+                    <img src="assets/ram-motors/RamMotors.jpg" alt="Ram Motors pre-owned car dealership branding and service highlights" width="1080" height="1080" loading="lazy" decoding="async">
                 </div>
-
-                <div class="text-center">
-                    <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #6a0dad, #9b5de5); border-radius: 50%; margin: 0 auto var(--spacing-lg); display: flex; align-items: center; justify-content: center; font-weight: bold; color: white;">2</div>
-                    <h3>Design</h3>
-                    <p>Create beautiful, user-focused designs that align with your vision.</p>
+                <div class="work-project-copy">
+                    <p class="work-project-type">Client website</p>
+                    <h3>Ram Motors</h3>
+                    <p>A responsive website built by Dotnity for a Mumbai automotive business offering car buying and selling support, RTO services, and insurance assistance.</p>
+                    <ul class="work-project-tags" aria-label="Ram Motors website details">
+                        <li>Automotive</li>
+                        <li>Service information</li>
+                        <li>Contact &amp; directions</li>
+                    </ul>
+                    <div class="work-project-links">
+                        <a href="https://www.rammotors.in/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Visit Ram Motors <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+                    </div>
                 </div>
-
-                <div class="text-center">
-                    <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #6a0dad, #9b5de5); border-radius: 50%; margin: 0 auto var(--spacing-lg); display: flex; align-items: center; justify-content: center; font-weight: bold; color: white;">3</div>
-                    <h3>Development</h3>
-                    <p>Build robust, scalable code with regular testing and quality assurance.</p>
-                </div>
-
-                <div class="text-center">
-                    <div style="width: 60px; height: 60px; background: linear-gradient(135deg, #6a0dad, #9b5de5); border-radius: 50%; margin: 0 auto var(--spacing-lg); display: flex; align-items: center; justify-content: center; font-weight: bold; color: white;">4</div>
-                    <h3>Launch & Support</h3>
-                    <p>Deploy with confidence and maintain long-term success together.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- CTA Section -->
-        <section class="section" style="background: linear-gradient(135deg, #6a0dad, #9b5de5); color: white; border-radius: var(--radius-2xl); margin: 0 var(--spacing-md) var(--spacing-4xl);">
-            <div class="container text-center">
-                <h2 style="color: white;">Ready to Start Your Project?</h2>
-                <p style="color: rgba(255, 255, 255, 0.9); font-size: var(--font-size-lg); margin-bottom: var(--spacing-2xl);">
-                    Let's build something amazing together. Get in touch to discuss your next project.
-                </p>
-                <a href="contact.html" class="btn btn-outline-white btn-lg">
-                    <i class="bi bi-envelope"></i> Start a Conversation
-                </a>
-            </div>
+            </article>
         </section>
     </main>
 

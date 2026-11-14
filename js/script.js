@@ -1,7 +1,7 @@
 /**
  * Dotnity - Modern Website JavaScript
  * Client-side functionality for static pages
- * Features: filtering, form validation, scroll animations, navbar effects
+ * Features: form validation, scroll animations, navbar effects
  */
 
 // ================================================
@@ -9,7 +9,6 @@
 // ================================================
 
 document.addEventListener('DOMContentLoaded', function() {
-    initPortfolioFiltering();
     initSmoothScroll();
     initScrollAnimations();
     initFormValidation();
@@ -46,42 +45,6 @@ function initOffcanvasGuard() {
 
     window.addEventListener('resize', () => {
         enforceClosed();
-    });
-}
-
-// ================================================
-// PORTFOLIO FILTERING (Work Page)
-// ================================================
-
-function initPortfolioFiltering() {
-    const filterButtons = document.querySelectorAll('.filter-btn');
-    const projectItems = document.querySelectorAll('[data-category]');
-
-    if (filterButtons.length === 0) return;
-
-    filterButtons.forEach(button => {
-        button.addEventListener('click', function() {
-            const selectedFilter = this.getAttribute('data-filter');
-
-            // Update active button
-            filterButtons.forEach(btn => btn.classList.remove('active'));
-            this.classList.add('active');
-
-            // Filter and animate projects
-            projectItems.forEach(item => {
-                const categories = item.getAttribute('data-category').split(' ');
-                const shouldShow = selectedFilter === 'all' || categories.includes(selectedFilter);
-
-                if (shouldShow) {
-                    item.style.display = 'block';
-                    // Trigger reflow to restart animation
-                    void item.offsetWidth;
-                    item.style.animation = 'fadeIn 0.5s ease-out';
-                } else {
-                    item.style.display = 'none';
-                }
-            });
-        });
     });
 }
 
@@ -152,7 +115,7 @@ function initScrollAnimations() {
 
     // Observe elements that should animate on scroll
     const elementsToAnimate = document.querySelectorAll(
-        '.card, [data-category], .feature-item, .social-link'
+        '.card, .feature-item, .social-link'
     );
 
     elementsToAnimate.forEach(element => {
