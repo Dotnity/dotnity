@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Pingnity</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta name="description" content="Privacy Policy for Pingnity, an Android website and API monitoring application.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body { font-size: 1rem; line-height: 1.6; }
+    .policy-container { max-width: 900px; }
+    .section-title { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-md navbar-light bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Pingnity</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="pingnity-privacy-policy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="py-4">
+    <div class="container policy-container">
+      <header class="mb-4 text-center">
+        <h1 class="h3 mb-2">Pingnity Privacy Policy</h1>
+        <p class="text-muted mb-0 small">Effective date: November 29, 2026</p>
+      </header>
+
+      <div class="card mb-4 p-3">
+        <h2 class="h5 section-title">1. Overview</h2>
+        <p class="mb-0">Pingnity: API &amp; Site Monitor helps you check the availability, response times, and SSL certificate expiry of websites and APIs. This policy explains what information the Android app uses, where it is stored, and what is sent when a check runs. Pingnity does not send your monitor list or check history to Dotnity-operated servers, and Dotnity does not collect or sell personal information through the app.</p>
+      </div>
+
+      <div class="card mb-4 p-3">
+        <h2 class="h5 section-title">2. Information Stored on Your Device</h2>
+        <p>Pingnity stores app data locally in a Room SQLite database on your device. This can include:</p>
+        <ul class="mb-0">
+          <li>The website or API addresses and check settings you add.</li>
+          <li>Authentication credentials you choose to save for a monitor.</li>
+          <li>Check results, response times, status codes, SSL details, and response-header diagnostics.</li>
+          <li>App preferences and locally scheduled monitoring information.</li>
+        </ul>
+      </div>
+
+      <div class="card mb-4 p-3">
+        <h2 class="h5 section-title">3. Network Checks and Information Sent to Monitored Services</h2>
+        <p>To perform a check, Pingnity connects from your device to the website or API address you configured. The destination service receives the request and may see your device’s public IP address, the request headers, and any request information or credentials configured for that monitor. The destination service may log or otherwise process requests under its own privacy policy; Dotnity does not control those services.</p>
+        <p class="mb-0">Pingnity can monitor HTTP or HTTPS addresses. HTTPS encrypts the connection between your device and the monitored service; HTTP does not. Use HTTPS when sending credentials or other sensitive information. Check results and response diagnostics are kept locally and are not uploaded to Dotnity servers.</p>
+      </div>
+
+      <div class="card mb-4 p-3">
+        <h2 class="h5 section-title">4. Permissions and Background Activity</h2>
+        <ul class="mb-0">
+          <li><strong>Internet and network state:</strong> Used to make checks and determine whether a network connection is available.</li>
+          <li><strong>Background work and wake lock:</strong> Used to run checks you schedule, including after the device restarts.</li>
+          <li><strong>Notifications:</strong> If allowed, used for local alerts about downtime and SSL certificate expiry. You can control notification permission in Android settings.</li>
+        </ul>
+        <p class="mt-2 mb-0">Pingnity does not use push-notification servers to deliver these alerts; background checks and alerts are handled by the app on your device.</p>
+      </div>
+
+      <div class="card mb-4 p-3">
+        <h2 class="h5 section-title">5. Sharing and Third Parties</h2>
+        <p class="mb-0">Dotnity does not sell your app data or share your monitor list and check history with advertisers. Network requests go to the destinations you configure. If you export a report or use Android’s share features, the file or information you choose to share is handled by the app or service you select and is subject to its own terms and privacy policy.</p>
+      </div>
+
+      <div class="card mb-4 p-3">
+        <h2 class="h5 section-title">6. Data Retention and Deletion</h2>
+        <p class="mb-0">Your monitor settings and check history remain on your device until you delete them. You can delete monitors in the app, clear Pingnity’s storage in Android settings, or uninstall the app. Reports exported or shared outside the app are not deleted when you remove Pingnity; manage those files with the apps or storage locations where you saved them.</p>
+      </div>
+
+      <div class="card mb-4 p-3">
+        <h2 class="h5 section-title">7. Children’s Privacy</h2>
+        <p class="mb-0">Pingnity is not directed to children under 13, and Dotnity does not knowingly collect personal information from children through the app.</p>
+      </div>
+
+      <div class="card mb-4 p-3">
+        <h2 class="h5 section-title">8. Changes to This Policy</h2>
+        <p class="mb-0">We may update this policy when the app or its data practices change. The latest version and its effective date will be published on this page.</p>
+      </div>
+
+      <div class="card mb-4 p-3">
+        <h2 class="h5 section-title">9. Contact</h2>
+        <p class="mb-0">For privacy questions, contact <a href="mailto:privacy.dotnity@gmail.com">privacy.dotnity@gmail.com</a>.</p>
+      </div>
+
+      <footer class="text-center small text-muted mt-3 mb-5">
+        <p class="mb-0">© 2026 Dotnity. All rights reserved.</p>
+      </footer>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
