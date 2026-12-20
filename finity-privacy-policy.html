@@ -27,6 +27,7 @@
         <ul class="navbar-nav ms-auto">
           <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
           <li class="nav-item"><a class="nav-link active" aria-current="page" href="finity-privacy-policy.html">Privacy Policy</a></li>
+          <li class="nav-item"><a class="nav-link" href="finity-terms-of-service.html">Terms of Service</a></li>
         </ul>
       </div>
     </div>
@@ -36,122 +37,136 @@
     <div class="container policy-container">
       <header class="mb-4 text-center">
         <h1 class="h3 mb-2">Finity Privacy Policy</h1>
-        <p class="text-muted mb-0 small">Effective date: February 5, 2026</p>
+        <p class="text-muted mb-0 small">Effective Date: December 20, 2026 | Last Updated: December 20, 2026</p>
       </header>
 
       <div class="card mb-4 p-3">
         <h2 class="h5 section-title">1. Introduction</h2>
-        <p class="mb-0">Finity respects user privacy and is committed to protecting financial and personal data. This Privacy Policy explains what data the Finity Android application may collect or access, how that data is used, and the choices available to users. The policy uses clear, factual descriptions of data handling practices.</p>
+        <p class="mb-0">Finity, an application by Dotnity, is a local-first personal finance app for Android. This Privacy Policy explains what information Finity accesses or stores, how it is used, and the choices available to you.</p>
       </div>
 
       <div class="card mb-4 p-3">
-        <h2 class="h5 section-title">2. Data Collection &amp; Permissions</h2>
-        <p class="mb-2">The app requests permissions only when a feature requires them. Permissions are used solely for the stated purposes below.</p>
-
-        <div class="mb-3">
-          <h3 class="h6">Camera Permission</h3>
-          <p class="mb-0">Used only for scanning expense receipts. Images captured for receipt scanning are processed on-device for text recognition. Images are not uploaded to our servers unless the user explicitly enables Cloud Backup.</p>
-        </div>
-
-        <div class="mb-3">
-          <h3 class="h6">Contacts Permission</h3>
-          <p class="mb-0">Used only to assist users when selecting names while recording debts or shared expenses. Contact data is accessed temporarily to populate selection lists and is not stored on our servers.</p>
-        </div>
-
-        <div class="mb-3">
-          <h3 class="h6">Photos / Media Access</h3>
-          <p class="mb-0">Users may choose images from their gallery for receipt scanning. The app only accesses the image selected by the user and processes it on-device unless the user opts in to Cloud Backup.</p>
-        </div>
-
-        <div>
-          <h3 class="h6">Biometric Authentication</h3>
-          <p class="mb-0">Finity uses the device’s biometric systems (for example, fingerprint or face unlock) to provide a secure login option. The app never stores biometric data. It relies on the Android biometric APIs which return only a success or failure result.</p>
-        </div>
-      </div>
-
-      <div class="card mb-4 p-3">
-        <h2 class="h5 section-title">3. Financial Data Storage</h2>
-        <ul>
-          <li>All financial records (expenses, income, budgets, transactions) are stored locally on the user’s device using secure local storage mechanisms.</li>
-          <li>By default, data is never sent to our servers.</li>
-          <li>Data leaves the device only if the user enables Cloud Backup; in that case, backup files are stored in the user’s chosen cloud account as described below.</li>
+        <h2 class="h5 section-title">2. Local-First Architecture and Data Ownership</h2>
+        <ul class="mb-0">
+          <li>Finity stores transactions, budgets, account records, debts, and app data locally on your Android device.</li>
+          <li>The local database is protected with SQLCipher using AES-256 encryption. Encryption keys are protected by Android Keystore hardware-backed keys when supported by the device. The security of device-level access is also affected by the device manufacturer, Android version, and screen lock settings.</li>
+          <li>Financial data is never sent to or stored on Dotnity servers. Dotnity does not maintain a cloud database containing your transactions or financial records.</li>
         </ul>
       </div>
 
       <div class="card mb-4 p-3">
-        <h2 class="h5 section-title">4. Third-Party Services</h2>
-        <p class="mb-2">Finity integrates with certain third-party services. These services operate independently and maintain their own privacy policies.</p>
+        <h2 class="h5 section-title">3. Permissions and On-Device Features</h2>
+        <p class="mb-2">Finity requests permissions only for the features described below. Android may also show access controls or indicators that let you review or revoke permissions.</p>
 
-        <div class="mb-2">
-          <h3 class="h6">Google AdMob (Advertising)</h3>
-          <p class="mb-0">Used to display ads in the free version. Google may collect device identifiers (such as the Advertising ID) and usage data to provide personalized or non-personalized advertising. Please consult Google’s privacy documentation for details.</p>
+        <div class="mb-3">
+          <h3 class="h6">Read Contacts — Khata and Split</h3>
+          <p class="mb-0">Finity uses contact data to help you select people for Khata/debt records and split-expense participants. Contacts are used to populate selection lists on your device. Finity does not upload your address book to Dotnity servers.</p>
         </div>
 
-        <div class="mb-2">
-          <h3 class="h6">Google Drive (Cloud Backup)</h3>
-          <p class="mb-0">Used only if the user enables Cloud Backup. Backup files are stored in the user’s Google Drive account and are not stored on Finity servers. Users control and manage these backups through their Google Drive settings.</p>
+        <div class="mb-3">
+          <h3 class="h6">Camera and Photos — Receipt OCR</h3>
+          <p class="mb-0">Camera and selected photos are used so you can capture or choose a receipt for on-device text recognition (OCR). Finity processes receipt images locally for the OCR feature and does not send receipt images or extracted text to Dotnity servers.</p>
+        </div>
+
+        <div class="mb-3">
+          <h3 class="h6">Biometric Authentication — App Lock</h3>
+          <p class="mb-0">Where available, Finity uses Android fingerprint or face authentication for App Lock. Finity does not collect or store your biometric templates or biometric images. Authentication is performed by your device’s secure Android system and Finity receives only an authorization success or failure result.</p>
+        </div>
+
+        <div class="mb-3">
+          <h3 class="h6">Notifications and Exact Alarms — Payment Reminders</h3>
+          <p class="mb-0">If you enable reminders, Finity uses notification and exact-alarm permissions to schedule and display local payment reminders on the selected date and time. Reminder scheduling and alert delivery occur on your device.</p>
         </div>
 
         <div>
-          <h3 class="h6">On-device Text Recognition Library</h3>
-          <p class="mb-0">A text recognition library is used for receipt OCR. Image processing and text extraction are performed on-device when possible. No receipt images are sent to external servers for OCR unless the user has explicitly enabled a cloud-based OCR or backup option.</p>
+          <h3 class="h6">Notification Listener — Finity Smart Detection</h3>
+          <p class="mb-0">Finity includes an optional Finity Smart Detection feature that uses Android’s <code>BIND_NOTIFICATION_LISTENER_SERVICE</code> capability to read supported bank SMS notifications and bank push notifications. Its purpose is to detect potential financial activity and create draft transactions for you to review and confirm. Notification parsing occurs strictly on-device in real time. Notification content and detected draft data are never sent to external servers or third parties, and Dotnity does not receive these notifications.</p>
+          <p class="mb-0 mt-2">Smart Detection is disabled until you enable it and grant notification access in Android Settings. You can revoke that access at any time in Android Settings. If the service is not granted or is revoked, normal manual transaction entry remains available.</p>
+        </div>
+      </div>
+
+      <div class="card mb-4 p-3">
+        <h2 class="h5 section-title">4. Third-Party Services</h2>
+        <p class="mb-2">Finity integrates only with the third-party services described below. These providers operate independently and have their own privacy policies.</p>
+
+        <div class="mb-3">
+          <h3 class="h6">Google AdMob (Advertising)</h3>
+          <p class="mb-0">The free version of Finity may use Google AdMob to display advertisements. AdMob may process the Android Advertising ID, IP address, device and app information, ad interactions, and location-derived signals where permitted. This information is used for ad delivery, fraud prevention, measurement, and—where applicable—personalized or non-personalized advertising.</p>
+          <p class="mb-0 mt-2">You can opt out of personalized ads or reset/delete the Advertising ID through your Android device’s Privacy or Google Settings (for example, <strong>Settings &gt; Google &gt; Ads</strong>, where available). Available choices vary by Android version and region. Advertising-free use is also available with Finity Pro, where ad removal is supported and the current subscription is active.</p>
         </div>
 
-        <p class="mt-2 small text-muted">Third-party services listed above have separate privacy policies. We recommend reviewing those policies for details about their data practices.</p>
+        <div class="mb-3">
+          <h3 class="h6">Google Play Billing</h3>
+          <p class="mb-0">Finity subscriptions and purchases are processed securely by Google Play Billing. Google handles payment authorization and subscription information. Dotnity does not collect or receive your credit card number, bank account details, or other full payment-card information.</p>
+        </div>
+
+        <div>
+          <h3 class="h6">Google Drive Cloud Backup</h3>
+          <p class="mb-0">Finity offers a direct, user-managed Google Drive Cloud Backup feature. If you enable it, encrypted backup files are stored in the Google Drive account you select, not on Finity or Dotnity servers. You control authorization, backup creation, restoration, storage, and deletion through the app and Google Drive. Your Google account and Google Drive privacy terms apply.</p>
+        </div>
       </div>
 
       <div class="card mb-4 p-3">
         <h2 class="h5 section-title">5. Purpose of Data Usage</h2>
-        <p>Data accessed or stored by Finity is used for the following purposes:</p>
+        <p>Finity uses on-device information for the following purposes:</p>
         <ul>
-          <li>Provide personal finance tracking features such as expense and income recording.</li>
-          <li>Generate insights, summaries, and visualizations for user accounts.</li>
-          <li>Enable premium features (Finity Pro), including unlimited scanning and ad removal for subscribed users.</li>
-          <li>Secure app access using biometric authentication.</li>
+          <li>Record and organize expenses, income, budgets, debts, and shared expenses.</li>
+          <li>Create draft transactions from user-authorized Smart Detection, receipt OCR, and manual entry.</li>
+          <li>Generate on-device summaries and financial insights.</li>
+          <li>Schedule reminders and secure app access.</li>
+          <li>Provide Finity Pro features and validate purchases through Google Play.</li>
         </ul>
       </div>
 
       <div class="card mb-4 p-3">
         <h2 class="h5 section-title">6. Data Retention</h2>
-        <p class="mb-0">Most user data remains on the device and is removed when the app is uninstalled. If a user enables Cloud Backup, backup files remain in the user’s Google Drive account until the user deletes them manually. Users are responsible for managing and deleting backups from their cloud account.</p>
+        <p class="mb-0">Local app data remains on your device until you delete it within Finity or Android, clear app storage, or uninstall the app. Google Drive backups remain in your Drive account until you delete them manually. Exported or shared files remain under the control of the destination app or location and are not deleted automatically by Finity.</p>
       </div>
 
       <div class="card mb-4 p-3">
         <h2 class="h5 section-title">7. Data Sharing</h2>
         <ul>
           <li>We do not sell user data.</li>
-          <li>We do not share personal financial data with advertisers.</li>
-          <li>Data is processed by third-party services only as described in the “Third-Party Services” section above.</li>
+          <li>We do not share financial records or notification contents with advertisers.</li>
+          <li>Financial data is not shared with or uploaded to Dotnity servers.</li>
+          <li>Information may be processed by Google AdMob, Google Play Billing, or Google Drive only as described in this policy and according to Google’s privacy terms.</li>
         </ul>
       </div>
 
       <div class="card mb-4 p-3">
         <h2 class="h5 section-title">8. Children’s Privacy</h2>
-        <p class="mb-0">Finity is not intended for children under 13. We do not knowingly collect personal information from children under 13. If we become aware that we have collected personal information from a child under 13, we will take steps to delete such information.</p>
+        <p class="mb-0">Finity is not intended for children under 13. We do not knowingly collect personal information from children under 13.</p>
       </div>
 
       <div class="card mb-4 p-3">
         <h2 class="h5 section-title">9. Security</h2>
-        <p class="mb-0">Finity implements reasonable technical measures to protect data stored on the device. Security practices include local device storage protections, optional biometric authentication, and support for encrypted backups when the user enables Cloud Backup through a compatible cloud provider.</p>
+        <p class="mb-0">Finity uses SQLCipher AES-256 database encryption and Android Keystore protection for encryption keys where device hardware and Android support are available. Optional biometric App Lock provides an additional access control, and Google Drive backups are direct user-managed encrypted backups. No method of device or cloud storage is completely risk-free; users should keep their devices updated and protect their screen lock and Google account.</p>
       </div>
 
       <div class="card mb-4 p-3">
-        <h2 class="h5 section-title">10. User Control</h2>
-        <ul>
-          <li>Users can delete app data by uninstalling the app from their device.</li>
-          <li>Users can remove cloud backups by deleting the relevant files from their Google Drive account.</li>
-          <li>Upgrading to Finity Pro removes ads for the user account where applicable.</li>
+        <h2 class="h5 section-title">10. Data Control and Deletion</h2>
+        <ul class="mb-0">
+          <li><strong>Delete local data:</strong> Go to Android Settings &gt; Apps &gt; Finity &gt; Storage and clear Finity’s storage, or uninstall Finity. Clearing storage or uninstalling removes locally stored Finity data from the device.</li>
+          <li><strong>Delete cloud backups:</strong> Open Google Drive and delete Finity backup files from your Drive account. Files in the Google Drive Trash may remain until you empty the Trash or Drive retention rules delete them.</li>
+          <li><strong>Revoke permissions:</strong> Notification Listener access can be revoked in Android Settings. Other permissions, including camera, photos, contacts, notifications, exact alarms, and biometrics, can be reviewed or revoked in Android app permission settings.</li>
+          <li><strong>Remove ads:</strong> Use your Android Advertising ID controls or upgrade to Finity Pro, where ad removal applies.</li>
         </ul>
       </div>
 
       <div class="card mb-4 p-3">
         <h2 class="h5 section-title">11. Contact Information</h2>
-        <p class="mb-0">For privacy-related questions, please contact us at:</p>
-        <p class="mb-0"><a href="mailto:privacy.dotnity@gmail.com">privacy.dotnity@gmail.com</a></p>
+        <p class="mb-1">For privacy-related questions or requests, contact Dotnity:</p>
+        <p class="mb-1"><strong>Email:</strong> <a href="mailto:privacy.dotnity@gmail.com">privacy.dotnity@gmail.com</a></p>
+        <p class="mb-0"><strong>Website:</strong> <a href="https://www.dotnity.com" target="_blank" rel="noopener noreferrer">https://www.dotnity.com</a></p>
+      </div>
+
+      <div class="card mb-4 p-3">
+        <h2 class="h5 section-title">12. Changes to This Policy</h2>
+        <p class="mb-0">Dotnity may update this Privacy Policy when the app or its data practices change. The latest Effective Date and Last Updated date will be shown at the top of this page.</p>
       </div>
 
       <footer class="text-center small text-muted mt-3 mb-5">
-        <p class="mb-0">© 2026 Finity. All rights reserved.</p>
+        <p class="mb-0">© 2026 Dotnity. All rights reserved.</p>
       </footer>
     </div>
   </main>
