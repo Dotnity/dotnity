@@ -50,6 +50,7 @@
           <li>Keynity is built as a local-first app. Your passwords, payment card information, notes, and other vault content are stored locally on the device you use.</li>
           <li>We do not own, host, or maintain any central server that stores your vault data as a service.</li>
           <li>You remain in control of your data and can move it by exporting backups or transferring the app data yourself.</li>
+          <li><strong>Restore Keys:</strong> Keynity integrates with Android Credential Manager to allow users to store an encrypted restore key with their system credential provider to facilitate vault recovery across app reinstallations.</li>
         </ul>
       </div>
 
@@ -80,6 +81,11 @@
           <h3 class="h6">Biometric permissions</h3>
           <p class="mb-0">Biometric permissions are used only to unlock the app or confirm access. These permissions are handled by the device operating system and are not used to create a separate database of your identity.</p>
         </div>
+
+        <div class="mt-3">
+          <h3 class="h6">Notifications Permission</h3>
+          <p class="mb-0">If granted, Keynity uses local notifications solely to trigger on-device alerts for credit card statement due dates and expiring payment cards. Notification schedules are managed entirely on-device without sending data externally.</p>
+        </div>
       </div>
 
       <div class="card mb-4 p-3">
@@ -93,12 +99,18 @@
           <h3 class="h6">Google Play Services</h3>
           <p class="mb-0">Google Play Services may provide standard platform functions such as crash reporting or diagnostics, depending on your device settings and app configuration. Any such data is governed by Google’s own policies and is not used to store your vault data.</p>
         </div>
+
+        <div class="mt-3">
+          <h3 class="h6">Google Play In-App Updates API</h3>
+          <p class="mb-0">Used to check for and apply official app updates directly through the Google Play Store.</p>
+        </div>
       </div>
 
       <div class="card mb-4 p-3">
         <h2 class="h5 section-title">6. Backup and Data Portability</h2>
         <ul>
           <li>You can export encrypted backups manually from the app and keep them under your own control.</li>
+          <li>In addition to manual exports, users can optionally enable Automatic Local Backups to a folder of their choice on their device via Android's Storage Access Framework (SAF). Auto-backups are encrypted using the user's designated password before being written to local storage.</li>
           <li>Backups are designed to be portable so you can restore your data on another compatible device if needed.</li>
           <li>Because the app is local-first, your data remains under your control rather than being maintained by a remote service.</li>
         </ul>
